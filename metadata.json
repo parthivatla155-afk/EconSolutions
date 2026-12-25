@@ -1,0 +1,6 @@
+{
+  "name": "EconSolutions",
+  "description": "Complete step-by-step solutions with interactive PPF, indifference curve, and budget constraint diagrams for Economics Quiz I and Quiz II.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
